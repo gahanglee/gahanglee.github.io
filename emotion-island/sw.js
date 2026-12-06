@@ -1,11 +1,11 @@
 // 情緒島 Service Worker（由 scripts/pwa-postbuild.mjs 在每次建置時產生，請勿直接修改 dist/sw.js）
-const BUILD_ID = 'cacc3a09468d4e';
+const BUILD_ID = '4fba35e9fd147e';
 const PRECACHE = 'ei-precache-' + BUILD_ID;
 const RUNTIME = 'ei-runtime';
 const PRECACHE_URLS = [
   "/emotion-island/",
-  "/emotion-island/_expo/static/js/web/index-91ef7f4fd1574e5625baada0cbcbb999.js",
-  "/emotion-island/_expo/static/js/web/three-f32156f8e7382b8c0048f7f983ae5e98.js",
+  "/emotion-island/_expo/static/js/web/index-fb26823b20d93ae9ad90ed0cfbe21f79.js",
+  "/emotion-island/_expo/static/js/web/three-b83b661adb038d75237bcdc4df79a108.js",
   "/emotion-island/assets/assets/cards/ai_a2_chest.6542c976e022ed8ccb903b49be1810fa.png",
   "/emotion-island/assets/assets/cards/ai_a2_drink.28d6bd6b1cb0b033094c0ad8d281b4ef.png",
   "/emotion-island/assets/assets/cards/ai_a2_find.43f50ffa84bc6b6a6d4ba3e1215a49b3.png",
@@ -207,6 +207,7 @@ const PRECACHE_URLS = [
   "/emotion-island/name-test.html",
   "/emotion-island/pwa.js",
   "/emotion-island/sound-test.html",
+  "/emotion-island/tutorial/app-tutorial-poster.jpg",
   "/emotion-island/voice-compare.html"
 ];
 // App 所在路徑：Vercel 為 /，個人網站為 /emotion-island/
@@ -250,6 +251,7 @@ self.addEventListener('fetch', event => {
   if (url.origin !== self.location.origin) return;           // Supabase、Google 表單等外部服務一律直接連線
   if (url.pathname.startsWith(BASE + 'api/')) return;         // 雲端語音等 API 不快取
   if (url.pathname === BASE + 'sw.js') return;
+  if (url.pathname.endsWith('.mp4')) return;                   // 影片用瀏覽器原生的分段下載（Range），不經快取
 
   // 開啟 App（頁面導覽）：先連網路，連不上就用存在裝置上的版本
   if (req.mode === 'navigate') {
