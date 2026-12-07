@@ -1,0 +1,106 @@
+---
+layout: default
+title: 情緒島 APP 使用滿意度調查
+permalink: /app-survey/
+---
+
+<style>
+  .sv{max-width:720px;margin:0 auto;padding:7rem 1.25rem 5rem;color:#333;line-height:1.7}
+  .sv h1{font-size:1.6rem;margin-bottom:.5rem}
+  .sv fieldset{border:1px solid #e6dcc8;border-radius:12px;margin:1.2rem 0;padding:1rem 1.2rem;background:#fffaf0}
+  .sv legend{font-weight:700;padding:0 .4rem}
+  .sv .q{margin:1rem 0}
+  .sv .scale{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.3rem}
+  .sv .scale label{flex:1 1 0;min-width:58px;text-align:center;border:1px solid #d9cdb4;border-radius:8px;padding:.45rem .2rem;cursor:pointer;background:#fff;font-size:.9rem}
+  .sv .scale input{position:absolute;opacity:0}
+  .sv .scale label:has(input:checked){background:#f4a62a;color:#fff;border-color:#f4a62a}
+  .sv .scale label:has(input:focus-visible){outline:3px solid #2b6cb0}
+  .sv textarea,.sv select{width:100%;padding:.6rem;border:1px solid #d9cdb4;border-radius:8px;font:inherit}
+  .sv button{background:#f4a62a;border:0;color:#fff;font-size:1.05rem;padding:.8rem 2rem;border-radius:10px;cursor:pointer}
+  .sv button:disabled{opacity:.5}
+  .sv .note{font-size:.88rem;color:#666}
+  .sv .hp{position:absolute;left:-9999px}
+  #msg{margin-top:1rem;font-weight:700}
+</style>
+
+<main class="sv">
+  <h1>情緒島 APP 使用滿意度調查</h1>
+  <p class="note">本問卷匿名填寫，約 3 分鐘；不蒐集姓名、聯絡方式或孩子的任何資料，結果僅作研究與改進 APP 之用。請依實際使用經驗，從 1（非常不同意）到 5（非常同意）作答。</p>
+
+  <form id="f" novalidate>
+    <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <fieldset><legend>您的身分</legend>
+      <select name="role" required>
+        <option value="">請選擇</option>
+        <option>教師</option><option>家長</option><option>其他</option>
+      </select>
+    </fieldset>
+    <div id="items"></div>
+    <fieldset><legend>開放意見（選填，請勿填寫姓名或可辨識孩子的資訊）</legend>
+      <div class="q"><label>最喜歡或最有幫助的地方<textarea name="pros" rows="3" maxlength="500"></textarea></label></div>
+      <div class="q"><label>希望改進的地方<textarea name="advice" rows="3" maxlength="500"></textarea></label></div>
+    </fieldset>
+    <button id="go" type="submit">送出</button>
+    <div id="msg" role="status"></div>
+  </form>
+</main>
+
+<script>
+/* 貼上 Apps Script 部署後的 /exec 網址；留空時只顯示「尚未啟用」，不會送出任何資料 */
+var ENDPOINT = '';
+
+var GROUPS = [
+  ['操作與介面', [
+    ['u1','我（或孩子）能很快學會使用這個 APP'],
+    ['u2','APP 的按鈕與文字清楚，容易看懂'],
+    ['u3','從入口進到各個功能很順暢'],
+    ['u4','APP 運作穩定，不常出現問題']]],
+  ['內容與情緒學習', [
+    ['c1','情緒卡片與情緒臉孔的內容適合學前幼兒'],
+    ['c2','APP 能幫助幼兒認識與說出自己的情緒'],
+    ['c3','情緒挑戰與安撫活動能引起幼兒的興趣'],
+    ['c4','APP 的內容與教學現場或家庭需求相符']]],
+  ['互動功能', [
+    ['f1','「我的心情」記錄功能好用'],
+    ['f2','太陽花呼吸練習能協助幼兒平靜下來'],
+    ['f3','語音練習功能使用順利']]],
+  ['整體', [
+    ['s1','整體而言，我對這個 APP 感到滿意'],
+    ['s2','我願意推薦這個 APP 給其他教師或家長']]]
+];
+var LABELS = ['非常不同意','不同意','普通','同意','非常同意'];
+var box = document.getElementById('items');
+GROUPS.forEach(function (g) {
+  var fs = document.createElement('fieldset');
+  fs.innerHTML = '<legend>' + g[0] + '</legend>';
+  g[1].forEach(function (q) {
+    var d = document.createElement('div'); d.className = 'q';
+    var h = '<div>' + q[1] + '</div><div class="scale" role="radiogroup" aria-label="' + q[1] + '">';
+    for (var i = 1; i <= 5; i++)
+      h += '<label><input type="radio" name="' + q[0] + '" value="' + i + '"> ' + i + '<br><small>' + LABELS[i-1] + '</small></label>';
+    d.innerHTML = h + '</div>'; fs.appendChild(d);
+  });
+  box.appendChild(fs);
+});
+
+var f = document.getElementById('f'), msg = document.getElementById('msg'), go = document.getElementById('go');
+f.addEventListener('submit', function (ev) {
+  ev.preventDefault();
+  var fd = new FormData(f), d = {}, miss = [];
+  fd.forEach(function (v, k) { d[k] = v; });
+  if (!d.role) miss.push('身分');
+  GROUPS.forEach(function (g) { g[1].forEach(function (q) { if (!d[q[0]]) miss.push(q[1]); }); });
+  if (miss.length) { msg.textContent = '還有 ' + miss.length + ' 題未填，請補完再送出。'; return; }
+  if (!ENDPOINT) { msg.textContent = '問卷尚未啟用，資料未送出。'; return; }
+  try { if (localStorage.getItem('sv_done')) { msg.textContent = '此裝置已填寫過，謝謝您！'; return; } } catch (e) {}
+  go.disabled = true; msg.textContent = '送出中…';
+  fetch(ENDPOINT, { method: 'POST', headers: {'Content-Type': 'text/plain;charset=utf-8'}, body: JSON.stringify(d) })
+    .then(function (r) { return r.json(); })
+    .then(function (j) {
+      if (!j.ok) throw 0;
+      try { localStorage.setItem('sv_done', '1'); } catch (e) {}
+      f.style.display = 'none'; msg.textContent = '已送出，謝謝您的回饋！';
+    })
+    .catch(function () { go.disabled = false; msg.textContent = '送出失敗，請稍後再試。'; });
+});
+</script>
