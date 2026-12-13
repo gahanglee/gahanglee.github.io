@@ -1,0 +1,97 @@
+/* 注音小學堂 手機版（直式）。平板橫式 1280×800 維持原版。 */
+@media (max-width: 1000px) {
+  html, body { max-width: 100%; overflow-x: hidden; -webkit-text-size-adjust: 100%; }
+  .zy-root {
+    width: 100% !important; height: auto !important; min-height: 100vh; min-height: 100dvh;
+    padding: 14px 14px calc(28px + env(safe-area-inset-bottom)) !important;
+    gap: 14px !important; overflow: hidden !important;
+  }
+  /* 通用：頂端列自動換行 */
+  .zy-head { flex-wrap: wrap !important; gap: 10px 12px !important; }
+  .zy-head > a { width: 48px !important; height: 48px !important; flex: none; }
+  .zy-pill { padding: 4px 14px !important; min-height: 44px !important; }
+  .zy-pill span { font-size: 22px !important; }
+  .zy-bar { flex: 1 1 120px !important; min-width: 120px; }
+  .zy-head > div:not(.zy-bar):not(.zy-bubble):not(.zy-spacer):not(.zy-lvlnav):not(.zy-pill):not(.zy-ttl) { font-size: 15px !important; }
+  .zy-head > .zy-ttl { font-size: 22px !important; }
+
+  /* 學習地圖 */
+  .zy-mascot { width: 44px !important; height: 44px !important; flex: none; }
+  .zy-bubble { padding: 8px 14px !important; border-radius: 18px !important; flex: 1 1 200px !important; min-width: 0; }
+  .zy-head > .zy-pill { margin-left: auto; }
+  .zy-bubble > div:first-child { font-size: 19px !important; }
+  .zy-bubble > div:last-child { font-size: 14px !important; }
+  .zy-spacer { display: none !important; }
+  .zy-map { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; gap: 14px 8px !important; }
+  .zy-cell { padding-top: 0 !important; }
+  .zy-circle {
+    width: min(26vw, 120px) !important; height: min(26vw, 120px) !important;
+    border-radius: 50% !important;
+  }
+  .zy-circle > span:first-child { font-size: clamp(30px, 9vw, 44px) !important; }
+  .zy-circle > span + span { font-size: 14px !important; line-height: 22px !important; padding: 0 10px !important; }
+  .zy-circle svg { width: 32px !important; height: 32px !important; }
+  .zy-cell > div:nth-last-child(2) > div:first-child { font-size: 13px !important; }
+  .zy-cell > div:nth-last-child(2) > div:last-child { font-size: 17px !important; letter-spacing: 1px !important; }
+  .zy-fab {
+    position: relative !important; right: auto !important; bottom: auto !important; z-index: 1; width: 100%; box-sizing: border-box; justify-content: center;
+    min-height: 56px !important; font-size: 22px !important; padding: 0 20px !important;
+  }
+
+  /* 符號學習 */
+  .zy-cols { flex-direction: column !important; gap: 16px !important; }
+  .zy-tabs { width: 100% !important; grid-template-columns: repeat(auto-fill, minmax(56px, 1fr)) !important; overflow: visible !important; padding: 2px !important; }
+  .zy-tabs button { min-height: 56px; }
+  .zy-tabs button span { font-size: 30px !important; }
+  .zy-card { padding: 14px !important; border-radius: 24px !important; flex: none !important; }
+  .zy-canvas { width: min(100%, 340px) !important; height: auto !important; aspect-ratio: 1 / 1; }
+  .zy-stroke { width: 88% !important; height: 88% !important; }
+  .zy-card button { min-height: 48px !important; font-size: 18px !important; padding: 0 20px !important; }
+  .zy-side { width: 100% !important; }
+  .zy-side > button > span { font-size: 22px !important; }
+  .zy-side button { min-height: 68px !important; }
+  .zy-foot { justify-content: stretch !important; }
+  .zy-foot a { width: 100%; box-sizing: border-box; justify-content: center; font-size: 22px !important; min-height: 56px !important; }
+
+  /* 聽音選字 */
+  .zy-lvlnav { order: 5; width: 100%; justify-content: space-between; }
+  .zy-lvlnav > div { min-width: 0 !important; font-size: 19px !important; }
+  .zy-chips { grid-template-columns: repeat(auto-fill, minmax(54px, 1fr)) !important; }
+  .zy-chips button { width: auto !important; min-height: 54px; }
+  .zy-title { font-size: 24px !important; text-align: center; }
+  .zy-opts { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 14px !important; }
+  .zy-opts button { min-height: 120px; }
+  .zy-opts button span { font-size: 56px !important; }
+  .zy-result { flex-wrap: wrap; gap: 12px !important; }
+  .zy-result > div { font-size: 20px !important; padding: 10px 18px !important; }
+  .zy-result button { font-size: 20px !important; }
+  .zy-dialog { width: calc(100% - 32px) !important; padding: 22px 18px !important; border-radius: 28px !important; }
+  .zy-dialog > div:nth-child(2) { font-size: 30px !important; }
+  .zy-dialog svg { width: 48px !important; height: 48px !important; }
+  .zy-overlay { position: fixed !important; }
+
+  /* 拼音練習 */
+  .zy-wrap { flex-direction: column !important; text-align: center; gap: 10px !important; }
+  .zy-wrap > div:last-child { font-size: 22px !important; }
+  .zy-slots { flex-wrap: wrap; justify-content: center; gap: 8px !important; }
+  .zy-slots > div:nth-child(even) { font-size: 30px !important; }
+  .zy-slots > div:nth-child(odd) { transform: scale(.82); transform-origin: center; margin: -6px -4px; }
+  .zy-pickers { flex-direction: column !important; align-items: center !important; gap: 18px !important; }
+  .zy-pickers > div > div:nth-child(2) { flex-wrap: wrap; justify-content: center; }
+  .zy-pickers button { min-width: 52px; min-height: 52px; }
+
+  /* 家長專區 */
+  .zy-left { width: 100% !important; }
+  .zy-stats { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+  .zy-levels { padding: 14px !important; flex: none !important; }
+  .zy-legend { flex-wrap: wrap; gap: 8px 12px !important; }
+  .zy-legend > div:first-child { flex: 1 1 100% !important; font-size: 18px !important; }
+  .zy-lv { width: 50px !important; font-size: 14px !important; white-space: nowrap; flex: none; }
+  .zy-st { width: auto !important; min-width: 0; font-size: 12px !important; white-space: nowrap; flex: none; }
+  .zy-levels svg { width: 14px !important; height: 14px !important; }
+  .zy-syms { gap: 4px !important; min-width: 0; }
+  .zy-syms > div { width: auto !important; flex: 1 1 0; min-width: 0 !important; max-width: 40px; height: 34px !important; min-height: 0 !important; font-size: 18px !important; }
+  .zy-left > div:last-child { flex-wrap: wrap; justify-content: center; padding: 12px !important; }
+  .zy-left > div:last-child > div:first-child { flex: 1 1 100% !important; }
+  .zy-left > div:last-child > div:not(:first-child) { flex: 1 1 60px; }
+}

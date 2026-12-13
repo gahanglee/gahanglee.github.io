@@ -2,13 +2,20 @@
 <html lang="zh-Hant">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=1280, user-scalable=yes">
+<meta id="vp" name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFF6E5">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<script src="mobile.js"></script>
 <title>家長專區</title>
 <script src="./support.js"></script>
 </head>
 <body>
 <x-dc>
 <helmet>
+<link rel="stylesheet" href="mobile.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@500;700;900&amp;display=swap" rel="stylesheet">
 <style>
@@ -16,25 +23,25 @@ body{margin:0;font-family:'Noto Sans TC',system-ui,sans-serif;color:#2B2A4C}
 a{color:inherit;text-decoration:none}
 </style>
 </helmet>
-<div style="width:1280px;height:800px;box-sizing:border-box;background:#FFF6E5;padding:28px 48px 32px;display:flex;flex-direction:column;gap:20px;overflow:hidden;font-family:'Noto Sans TC',system-ui,sans-serif;color:#2B2A4C">
+<div class="zy-root" style="width:1280px;height:800px;box-sizing:border-box;background:#FFF6E5;padding:28px 48px 32px;display:flex;flex-direction:column;gap:20px;overflow:hidden;font-family:'Noto Sans TC',system-ui,sans-serif;color:#2B2A4C">
 
-<div style="display:flex;align-items:center;gap:20px">
+<div class="zy-head" style="display:flex;align-items:center;gap:20px">
 <a href="Main.dc.html" aria-label="回孩子畫面" style="width:56px;height:56px;border-radius:28px;background:#fff;border:3px solid #2B2A4C;display:flex;align-items:center;justify-content:center">
 <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2B2A4C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
 </a>
-<div style="font-size:32px;font-weight:900">家長專區</div>
+<div class="zy-ttl" style="font-size:32px;font-weight:900">家長專區</div>
 <div style="font-size:20px;font-weight:500;color:#5A5770">小朋友的學習進度</div>
 <div style="flex:1"></div>
-<div style="display:flex;align-items:center;gap:10px;background:#fff;border:3px solid #2B2A4C;border-radius:32px;padding:6px 18px;min-height:48px;box-sizing:border-box">
+<div class="zy-pill" style="display:flex;align-items:center;gap:10px;background:#fff;border:3px solid #2B2A4C;border-radius:32px;padding:6px 18px;min-height:48px;box-sizing:border-box">
 <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z" fill="#FFC93C" stroke="#2B2A4C" stroke-width="1.5" stroke-linejoin="round"/></svg>
 <span style="font-size:26px;font-weight:900" aria-label="星星 {{stars}} 顆">{{stars}}</span>
 </div>
 </div>
 
-<div style="display:flex;gap:28px;flex:1;min-height:0">
+<div class="zy-cols" style="display:flex;gap:28px;flex:1;min-height:0">
 
-<div style="width:520px;display:flex;flex-direction:column;gap:20px">
-<div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px">
+<div class="zy-left" style="width:520px;display:flex;flex-direction:column;gap:20px">
+<div class="zy-stats" style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px">
 <sc-for list="{{stats}}" as="s" hint-placeholder-count="3">
 <div style="background:{{s.bg}};border:3px solid #2B2A4C;border-radius:22px;padding:12px 12px">
 <div style="font-size:16px;font-weight:700;white-space:nowrap">{{s.label}}</div>
@@ -71,8 +78,8 @@ a{color:inherit;text-decoration:none}
 </div>
 </div>
 
-<div style="flex:1;background:#fff;border:3px solid #2B2A4C;border-radius:28px;padding:20px 24px;display:flex;flex-direction:column;gap:14px">
-<div style="display:flex;align-items:center;gap:16px">
+<div class="zy-levels" style="flex:1;background:#fff;border:3px solid #2B2A4C;border-radius:28px;padding:20px 24px;display:flex;flex-direction:column;gap:14px">
+<div class="zy-legend" style="display:flex;align-items:center;gap:16px">
 <div style="font-size:22px;font-weight:900;flex:1">各關卡掌握度 · 目前第 {{curLevel}} 關</div>
 <sc-for list="{{legend}}" as="l" hint-placeholder-count="3">
 <div style="display:flex;align-items:center;gap:6px;font-size:16px;font-weight:700">
@@ -83,8 +90,8 @@ a{color:inherit;text-decoration:none}
 <div style="display:flex;flex-direction:column;gap:6px">
 <sc-for list="{{levelRows}}" as="r" hint-placeholder-count="10">
 <div style="{{r.rowStyle}}">
-<div style="width:64px;font-size:18px;font-weight:900">第{{r.id}}關</div>
-<div style="display:flex;gap:6px;flex:1">
+<div class="zy-lv" style="width:64px;font-size:18px;font-weight:900">第{{r.id}}關</div>
+<div class="zy-syms" style="display:flex;gap:6px;flex:1">
 <sc-for list="{{r.syms}}" as="y" hint-placeholder-count="4">
 <div style="{{y.style}}">{{y.s}}</div>
 </sc-for>
@@ -94,7 +101,7 @@ a{color:inherit;text-decoration:none}
 <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z" fill="{{s.fill}}" stroke="#2B2A4C" stroke-width="1.5" stroke-linejoin="round"/></svg>
 </sc-for>
 </div>
-<div style="width:96px;text-align:right;font-size:16px;font-weight:700;color:{{r.statusColor}}">{{r.status}}</div>
+<div class="zy-st" style="width:96px;text-align:right;font-size:16px;font-weight:700;color:{{r.statusColor}}">{{r.status}}</div>
 </div>
 </sc-for>
 </div>

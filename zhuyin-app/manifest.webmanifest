@@ -1,0 +1,17 @@
+{
+  "name": "注音小學堂",
+  "short_name": "注音小學堂",
+  "description": "注音符號學習 App：筆順、發音、聽音選字、拼音練習",
+  "lang": "zh-Hant",
+  "start_url": "./Main.dc.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FFF6E5",
+  "theme_color": "#FFF6E5",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
