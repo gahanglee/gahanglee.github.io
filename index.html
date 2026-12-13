@@ -95,7 +95,9 @@ title: 首頁
 
   /* ── EMOTION WHEEL ── */
   .wheel-section { max-width: 1100px; margin: 0 auto; padding: 4rem 2.5rem; }
-  .wheel-wrap { display: flex; flex-direction: column; align-items: center; }
+  .wheel-wrap { display: flex; flex-direction: column; align-items: center; width: 100%; min-width: 0; }
+  .wheel-wrap > * { max-width: 100%; min-width: 0; }
+  .wheel-hint { text-align: center; overflow-wrap: anywhere; }
   #emotionWheel { cursor: pointer; display: block; max-width: 420px; width: 100%; border-radius: 50%; }
   #emotionWheel:focus-visible { outline: 4px solid var(--orange); outline-offset: 6px; }
   .info-box { margin-top: 1.5rem; width: 100%; max-width: 440px; background: white; border: 1.5px solid var(--warm-divider); border-radius: 20px; padding: 1.4rem 1.6rem; text-align: center; min-height: 110px; display: flex; flex-direction: column; align-items: center; justify-content: center; transition: border-color 0.3s; }
@@ -150,6 +152,10 @@ title: 首頁
     .about-grid { grid-template-columns: 1fr; gap: 2rem; }
     .hp-contact { margin: 0 1.2rem 3rem; padding: 2.5rem 1.5rem; }
     .wheel-section { padding: 3rem 1.2rem; }
+    #emotionWheel { height: auto; aspect-ratio: 1 / 1; }
+    .reward-stars { flex-wrap: wrap; gap: 2px; min-width: 0; }
+    .reward-star { font-size: 1.1rem; }
+    .wheel-reward-bar { flex-wrap: wrap; padding: 0.7rem 0.9rem; }
   }
 
   /* ── REWARD SYSTEM ── */
