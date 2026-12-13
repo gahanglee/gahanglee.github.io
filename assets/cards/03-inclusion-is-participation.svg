@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1230" width="900" height="1230" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',system-ui,sans-serif" role="img" aria-label="同在一間教室，就是融合嗎？">
+<rect width="900" height="1230" rx="40" fill="#EEF0FB"/>
+<circle cx="820" cy="70" r="120" fill="#6B5BB5" opacity="0.10"/><circle cx="60" cy="1180" r="150" fill="#6B5BB5" opacity="0.08"/>
+<text x="450" y="130" text-anchor="middle" font-size="58" font-weight="900" fill="#2C3A42">同在一間教室，</text>
+<text x="450" y="204" text-anchor="middle" font-size="58" font-weight="900" fill="#2C3A42">就是融合嗎？</text>
+<rect x="190.0" y="258" width="520" height="60" rx="30" fill="#fff" stroke="#6B5BB5" stroke-width="3"/>
+<text x="450" y="299" text-anchor="middle" font-size="28" font-weight="700" fill="#6B5BB5">融合是「參與」，不只是「同在」</text>
+<rect x="50" y="368" width="800" height="150" rx="28" fill="#fff" stroke="#2C3A42" stroke-opacity="0.12" stroke-width="2"/>
+<circle cx="115" cy="443" r="36" fill="#6B5BB5"/><text x="115" y="456" text-anchor="middle" font-size="38" font-weight="900" fill="#fff">1</text>
+<text x="176" y="426" font-size="34" font-weight="800" fill="#2C3A42">在場不等於參與</text>
+<text x="176" y="466" font-size="26" font-weight="500" fill="#5A6B73">孩子坐在教室裡，也可能被排除在活動之外</text>
+<rect x="50" y="540" width="800" height="150" rx="28" fill="#fff" stroke="#2C3A42" stroke-opacity="0.12" stroke-width="2"/>
+<circle cx="115" cy="615" r="36" fill="#6B5BB5"/><text x="115" y="628" text-anchor="middle" font-size="38" font-weight="900" fill="#fff">2</text>
+<text x="176" y="598" font-size="34" font-weight="800" fill="#2C3A42">看見孩子的需要</text>
+<text x="176" y="638" font-size="26" font-weight="500" fill="#5A6B73">溝通方式與學習節奏，可能和多數孩子不同</text>
+<rect x="50" y="712" width="800" height="150" rx="28" fill="#fff" stroke="#2C3A42" stroke-opacity="0.12" stroke-width="2"/>
+<circle cx="115" cy="787" r="36" fill="#6B5BB5"/><text x="115" y="800" text-anchor="middle" font-size="38" font-weight="900" fill="#fff">3</text>
+<text x="176" y="770" font-size="34" font-weight="800" fill="#2C3A42">提供適合的支持</text>
+<text x="176" y="810" font-size="26" font-weight="500" fill="#5A6B73">視覺提示、調整活動、同儕引導都有幫助</text>
+<rect x="50" y="884" width="800" height="150" rx="28" fill="#fff" stroke="#2C3A42" stroke-opacity="0.12" stroke-width="2"/>
+<circle cx="115" cy="959" r="36" fill="#6B5BB5"/><text x="115" y="972" text-anchor="middle" font-size="38" font-weight="900" fill="#fff">4</text>
+<text x="176" y="942" font-size="34" font-weight="800" fill="#2C3A42">讓每個孩子都有位置</text>
+<text x="176" y="982" font-size="26" font-weight="500" fill="#5A6B73">每個人都有可以貢獻、被需要的角色</text>
+<rect x="50" y="1062" width="800" height="92" rx="46" fill="#6B5BB5"/>
+<text x="450" y="1120" text-anchor="middle" font-size="31" font-weight="800" fill="#fff">這一週，班上誰比較少被看見？</text>
+<text x="450" y="1200" text-anchor="middle" font-size="20" fill="#5A6B73" opacity="0.8">嘉晃 · James ｜ gahanglee.github.io</text>
+</svg>
