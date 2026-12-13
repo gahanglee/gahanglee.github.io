@@ -1,0 +1,36 @@
+---
+layout: default
+title: 幼兒教養圖卡
+permalink: /portfolio/infographics/
+---
+<div class="wrap" style="max-width:1100px">
+  <section class="section" style="border-top:none;padding-top:7rem">
+    <a href="{{ '/portfolio/' | relative_url }}" class="back-link">← 回到作品集</a>
+    <span class="section-tag">原創圖卡 × 延伸文章</span>
+    <h2 class="section-title">幼兒教養圖卡</h2>
+    <p style="color:var(--text-muted);margin-bottom:2.5rem;font-size:0.95rem;line-height:1.85;max-width:720px">10 張原創的幼兒教養圖卡，涵蓋情緒陪伴、動作發展、融合教育、教具活用與行為引導。每張圖卡都附一篇延伸文章，歡迎老師與家長參考使用。</p>
+    <div class="cards-grid">
+      {% for c in site.data.cards %}
+      {% assign post = site.posts | where: "infographic", c.id | first %}
+      <a class="card-item" href="{{ post.url | relative_url }}">
+        <img src="{{ '/assets/cards/' | append: c.file | append: '.svg' | relative_url }}" alt="圖卡：{{ c.title }}" loading="lazy" width="900" height="1230">
+        <div class="card-info">
+          <span class="p-tag p-tag-teal">{{ c.category }}</span>
+          <h4>{{ c.title }}</h4>
+          <span class="card-more">閱讀文章 →</span>
+        </div>
+      </a>
+      {% endfor %}
+    </div>
+  </section>
+</div>
+<style>
+  .cards-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.5rem}
+  .card-item{display:block;background:var(--bg);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;text-decoration:none;color:var(--text);transition:transform .2s,box-shadow .2s}
+  .card-item:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .card-item img{display:block;width:100%;height:auto}
+  .card-info{padding:1rem 1.1rem 1.2rem}
+  .card-info h4{font-size:1rem;line-height:1.5;margin:.6rem 0 .5rem}
+  .card-more{font-size:.78rem;color:var(--teal)}
+  @media (max-width:520px){.cards-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem}.card-info h4{font-size:.88rem}}
+</style>
