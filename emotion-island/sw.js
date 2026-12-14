@@ -1,11 +1,11 @@
 // 情緒島 Service Worker（由 scripts/pwa-postbuild.mjs 在每次建置時產生，請勿直接修改 dist/sw.js）
-const BUILD_ID = 'eca761cd76c969';
+const BUILD_ID = '12b387c526c59a';
 const PRECACHE = 'ei-precache-' + BUILD_ID;
 const RUNTIME = 'ei-runtime';
 const PRECACHE_URLS = [
   "/emotion-island/",
-  "/emotion-island/_expo/static/js/web/index-7145e13e0f5b38fc211cf8b667267dad.js",
-  "/emotion-island/_expo/static/js/web/three-b83b661adb038d75237bcdc4df79a108.js",
+  "/emotion-island/_expo/static/js/web/index-59b2a5283595a7c9cc625d64fbd61cdc.js",
+  "/emotion-island/_expo/static/js/web/three-d962517e385e9c90b0d1d3da3ffb0833.js",
   "/emotion-island/assets/assets/cards/ai_a2_chest.6542c976e022ed8ccb903b49be1810fa.png",
   "/emotion-island/assets/assets/cards/ai_a2_drink.28d6bd6b1cb0b033094c0ad8d281b4ef.png",
   "/emotion-island/assets/assets/cards/ai_a2_find.43f50ffa84bc6b6a6d4ba3e1215a49b3.png",
