@@ -112,7 +112,7 @@ const DEFAULT_TODOS=[
  {t:"代理教師甄選:報名(復興國小輔導室 9:00–16:00)",c:false,cat:"甄選",due:"2026-07-13"},
  {t:"代理教師甄選:甄試(9:30 報到、10:00 開始)",c:false,cat:"甄選",due:"2026-07-14"},
  {t:"LINE BOT:Anthropic API 儲值後上線",c:false,cat:"App",due:null},
- {t:"情緒小島 iOS 上架:Apple Developer 註冊 → EAS",c:false,cat:"App",due:null},
+ {t:"情緒島 iOS 上架:Apple Developer 註冊 → EAS",c:false,cat:"App",due:null},
  {t:"等秋季課表公布 → 確定碩士+師培選課",c:false,cat:"學業",due:null}];
 let todos=JSON.parse(localStorage.getItem("todos_v2")||"null")||DEFAULT_TODOS;
 let tcat=localStorage.getItem("tcat")||"all";
@@ -138,7 +138,7 @@ renderTF();renderT();
 
 /* 專案 */
 const PROJECTS=[
- {n:"情緒小島",s:"active",pct:85,d:"SEL App(RULER,我覺得→我想要→我可以)",x:"RN/Expo/TS+Supabase。22 情緒卡、角色宥宥/星星/樂樂。RULER 報告完成。下一步:Apple Developer → EAS → iOS 上架"},
+ {n:"情緒島",s:"active",pct:85,d:"SEL App(RULER,我覺得→我想要→我可以)",x:"RN/Expo/TS+Supabase。22 情緒卡、角色宥宥/星星/樂樂。RULER 報告完成。下一步:Apple Developer → EAS → iOS 上架"},
  {n:"多感官輔具行動研究",s:"active",pct:90,d:"低口語幼兒說話意圖,計畫 43 頁完成",x:"南大格式。輔具:ESP32+SU-03T、INMP441、WS2812。下一步:實施研究、蒐集資料"},
  {n:"代理教師甄選",s:"active",pct:60,d:"復興國小學前特教巡迴",x:"簡歷備妥、試教逐字稿 7 頁。7/13 報名、7/14 甄試"},
  {n:"學業雙軌",s:"active",pct:40,d:"碩士+師培並行",x:"碩士 18/32;師培 5/44(抵免)。等秋季課表"},
@@ -163,7 +163,7 @@ document.querySelectorAll("#pfilter button").forEach(b=>{if(b.dataset.f===pf){do
 
 /* 知識庫 */
 const K=[["特教知識",["合理調整手冊(2.3 萬字)+20 張資訊卡","合理調整網站專頁","118 張研習投影片(現場工具箱)","UDL 範例","情緒島競賽文件","試教分層提示","國語評量知識庫"]],
- ["研究論文",["多感官輔具行動研究(43 頁)","情緒小島 RULER 報告","論文計畫初稿(方案 A/B)","JABA 2025 文獻","南大文獻管道:SFX→Wiley proxy"]],
+ ["研究論文",["多感官輔具行動研究(43 頁)","情緒島 RULER 報告","論文計畫初稿(方案 A/B)","JABA 2025 文獻","南大文獻管道:SFX→Wiley proxy"]],
  ["心理諮商",["矛盾意象法:故觀減/失恐強","防混淆:減敏感 vs 暴露 vs 矛盾","Notion 考試筆記","口訣格式:本質→口訣→對照→自測"]],
  ["時間管理",["daily-briefing Artifact","每日 8:00 提醒","CWA 天氣排程","個人秘書 PWA"]]];
 K.forEach(([n,items])=>{const dt=document.createElement("details");
