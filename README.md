@@ -69,7 +69,7 @@ gahanglee.github.io/
 │   │   ├── system-cooperation.html
 │   │   └── counseling.html
 │   ├── portfolio.html       # 教材作品集
-│   ├── app.html             # 情緒島嶼 App
+│   ├── app.html             # 情緒島 App
 │   ├── blog.html            # 部落格列表
 │   └── contact.html         # 聯絡
 ├── images/                  # 從 intro-site 複製過來
