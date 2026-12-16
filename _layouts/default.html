@@ -26,6 +26,12 @@
 
 <main id="main-content" tabindex="-1">{{ content }}</main>
 
+{% if page.parent %}
+<nav class="back-bottom"{% if page.parent_wide %} style="max-width:1100px"{% endif %} aria-label="返回上一層">
+  <a class="back-link" href="{{ page.parent | relative_url }}">← 回到{{ page.parent_title }}</a>
+</nav>
+{% endif %}
+
 {% include footer.html %}
 
 <script>
