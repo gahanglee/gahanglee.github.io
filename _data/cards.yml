@@ -48,3 +48,14 @@
   title: "探索，是自由還是引導？"
   category: 教學策略
   summary: "自由探索與班級秩序，常被當成兩難。其實可以依活動目的，調整「自由」與「引導」的比例。"
+- id: "11"
+  file: 11-feeling-wheel-kids
+  title: "我現在是什麼心情？（幼兒版）"
+  category: 情緒陪伴
+  summary: "3–6 歲幼兒用：從四個大心情，找到更貼近的小詞。"
+- id: "12"
+  file: 12-feeling-wheel-adults
+  title: "情緒輪怎麼用（家長與老師版）"
+  category: 情緒陪伴
+  post: "11"
+  summary: "三層找詞：大情緒、更細、更具體，附五步提問順序。"

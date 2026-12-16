@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1380" width="900" height="1380" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',system-ui,sans-serif" role="img" aria-label="我現在是什麼心情？">
+<rect width="900" height="1380" rx="40" fill="#E9F5EE"/>
+<circle cx="820" cy="70" r="120" fill="#1F7A7A" opacity="0.10"/><circle cx="60" cy="1330" r="150" fill="#1F7A7A" opacity="0.08"/>
+<text x="450" y="130" text-anchor="middle" font-size="58" font-weight="900" fill="#2C3A42">我現在是</text>
+<text x="450" y="204" text-anchor="middle" font-size="58" font-weight="900" fill="#2C3A42">什麼心情？</text>
+<rect x="220.0" y="258" width="460" height="60" rx="30" fill="#fff" stroke="#1F7A7A" stroke-width="3"/>
+<text x="450" y="299" text-anchor="middle" font-size="28" font-weight="700" fill="#1F7A7A">先找大心情，再找更貼近的詞</text>
+<rect x="50" y="368" width="385" height="356" rx="34" fill="#FFF3D3" stroke="#F2B33D" stroke-width="5"/>
+<circle cx="242.5" cy="463" r="62" fill="#F2B33D" stroke="#2C3A42" stroke-width="4"/><circle cx="223.9" cy="455.56" r="5.58" fill="#2C3A42"/><circle cx="261.1" cy="455.56" r="5.58" fill="#2C3A42"/><path d="M218.94 474.16 Q242.5 505.16 266.06 474.16" stroke="#2C3A42" stroke-width="5" fill="none" stroke-linecap="round"/>
+<text x="242.5" y="578" text-anchor="middle" font-size="44" font-weight="900" fill="#2C3A42">開心</text>
+<rect x="72.5" y="613" width="104" height="54" rx="27" fill="#fff" stroke="#F2B33D" stroke-width="3"/>
+<text x="124.5" y="649" text-anchor="middle" font-size="24" font-weight="700" fill="#2C3A42">高興</text>
+<rect x="190.5" y="613" width="104" height="54" rx="27" fill="#fff" stroke="#F2B33D" stroke-width="3"/>
+<text x="242.5" y="649" text-anchor="middle" font-size="24" font-weight="700" fill="#2C3A42">興奮</text>
+<rect x="308.5" y="613" width="104" height="54" rx="27" fill="#fff" stroke="#F2B33D" stroke-width="3"/>
+<text x="360.5" y="649" text-anchor="middle" font-size="24" font-weight="700" fill="#2C3A42">得意</text>
+<text x="242.5" y="710" text-anchor="middle" font-size="22" fill="#5A6B73">我覺得＿＿＿</text>
+<rect x="465" y="368" width="385" height="356" rx="34" fill="#E4EEFB" stroke="#5B8FD6" stroke-width="5"/>
+<circle cx="657.5" cy="463" r="62" fill="#5B8FD6" stroke="#2C3A42" stroke-width="4"/><circle cx="638.9" cy="455.56" r="5.58" fill="#2C3A42"/><circle cx="676.1" cy="455.56" r="5.58" fill="#2C3A42"/><path d="M636.42 495.24 Q657.5 475.4 678.58 495.24" stroke="#2C3A42" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M638.9 464.488 q-5.022 13.392 0 17.856 q5.022 -4.464 0 -17.856z" fill="#BFE3FF" stroke="#2C3A42" stroke-width="2"/>
+<text x="657.5" y="578" text-anchor="middle" font-size="44" font-weight="900" fill="#2C3A42">難過</text>
+<rect x="487.5" y="613" width="104" height="54" rx="27" fill="#fff" stroke="#5B8FD6" stroke-width="3"/>
+<text x="539.5" y="649" text-anchor="middle" font-size="24" font-weight="700" fill="#2C3A42">想哭</text>
+<rect x="605.5" y="613" width="104" height="54" rx="27" fill="#fff" stroke="#5B8FD6" stroke-width="3"/>
+<text x="657.5" y="649" text-anchor="middle" font-size="24" font-weight="700" fill="#2C3A42">失望</text>
+<rect x="723.5" y="613" width="104" height="54" rx="27" fill="#fff" stroke="#5B8FD6" stroke-width="3"/>
+<text x="775.5" y="649" text-anchor="middle" font-size="24" font-weight="700" fill="#2C3A42">孤單</text>
+<text x="657.5" y="710" text-anchor="middle" font-size="22" fill="#5A6B73">我覺得＿＿＿</text>
+<rect x="50" y="749" width="385" height="356" rx="34" fill="#FDE4DF" stroke="#D9553F" stroke-width="5"/>
+<circle cx="242.5" cy="844" r="62" fill="#D9553F" stroke="#2C3A42" stroke-width="4"/><circle cx="223.9" cy="839.9079999999999" r="5.58" fill="#2C3A42"/><circle cx="261.1" cy="839.9079999999999" r="5.58" fill="#2C3A42"/><path d="M213.856 824.284 L232.828 832.0959999999999" stroke="#2C3A42" stroke-width="6" stroke-linecap="round"/><path d="M271.144 824.284 L252.17200000000003 832.0959999999999" stroke="#2C3A42" stroke-width="6" stroke-linecap="round"/><path d="M223.9 875.0 Q242.5 861.36 261.1 875.0" stroke="#2C3A42" stroke-width="5" fill="none" stroke-linecap="round"/>
+<text x="242.5" y="959" text-anchor="middle" font-size="44" font-weight="900" fill="#2C3A42">生氣</text>
+<rect x="72.5" y="994" width="104" height="54" rx="27" fill="#fff" stroke="#D9553F" stroke-width="3"/>
+<text x="124.5" y="1030" text-anchor="middle" font-size="24" font-weight="700" fill="#2C3A42">很煩</text>
+<rect x="190.5" y="994" width="104" height="54" rx="27" fill="#fff" stroke="#D9553F" stroke-width="3"/>
+<text x="242.5" y="1030" text-anchor="middle" font-size="24" font-weight="700" fill="#2C3A42">很氣</text>
+<rect x="308.5" y="994" width="104" height="54" rx="27" fill="#fff" stroke="#D9553F" stroke-width="3"/>
+<text x="360.5" y="1030" text-anchor="middle" font-size="24" font-weight="700" fill="#2C3A42">不公平</text>
+<text x="242.5" y="1091" text-anchor="middle" font-size="22" fill="#5A6B73">我覺得＿＿＿</text>
+<rect x="465" y="749" width="385" height="356" rx="34" fill="#EFE7F8" stroke="#8E6BB8" stroke-width="5"/>
+<circle cx="657.5" cy="844" r="62" fill="#8E6BB8" stroke="#2C3A42" stroke-width="4"/><circle cx="638.9" cy="836.56" r="8.370000000000001" fill="#fff" stroke="#2C3A42" stroke-width="3"/><circle cx="676.1" cy="836.56" r="8.370000000000001" fill="#fff" stroke="#2C3A42" stroke-width="3"/><circle cx="638.9" cy="836.56" r="3.348" fill="#2C3A42"/><circle cx="676.1" cy="836.56" r="3.348" fill="#2C3A42"/><path d="M638.9 871.9 q6.2 -7.4399999999999995 12.4 0 t12.4 0 t12.4 0" stroke="#2C3A42" stroke-width="5" fill="none" stroke-linecap="round"/>
+<text x="657.5" y="959" text-anchor="middle" font-size="44" font-weight="900" fill="#2C3A42">害怕</text>
+<rect x="487.5" y="994" width="104" height="54" rx="27" fill="#fff" stroke="#8E6BB8" stroke-width="3"/>
+<text x="539.5" y="1030" text-anchor="middle" font-size="24" font-weight="700" fill="#2C3A42">緊張</text>
+<rect x="605.5" y="994" width="104" height="54" rx="27" fill="#fff" stroke="#8E6BB8" stroke-width="3"/>
+<text x="657.5" y="1030" text-anchor="middle" font-size="24" font-weight="700" fill="#2C3A42">怕怕</text>
+<rect x="723.5" y="994" width="104" height="54" rx="27" fill="#fff" stroke="#8E6BB8" stroke-width="3"/>
+<text x="775.5" y="1030" text-anchor="middle" font-size="24" font-weight="700" fill="#2C3A42">擔心</text>
+<text x="657.5" y="1091" text-anchor="middle" font-size="22" fill="#5A6B73">我覺得＿＿＿</text>
+<rect x="63" y="1135" width="240" height="64" rx="32" fill="#fff" stroke="#1F7A7A" stroke-width="3"/><text x="183" y="1178" text-anchor="middle" font-size="28" font-weight="800" fill="#1F7A7A">① 指一指</text>
+<rect x="330" y="1135" width="240" height="64" rx="32" fill="#fff" stroke="#1F7A7A" stroke-width="3"/><text x="450" y="1178" text-anchor="middle" font-size="28" font-weight="800" fill="#1F7A7A">② 說一說</text>
+<rect x="597" y="1135" width="240" height="64" rx="32" fill="#fff" stroke="#1F7A7A" stroke-width="3"/><text x="717" y="1178" text-anchor="middle" font-size="28" font-weight="800" fill="#1F7A7A">③ 想辦法</text>
+<rect x="50" y="1219" width="800" height="92" rx="46" fill="#1F7A7A"/>
+<text x="450" y="1277" text-anchor="middle" font-size="31" font-weight="800" fill="#fff">你今天像哪一個心情？</text>
+<text x="450" y="1354" text-anchor="middle" font-size="20" fill="#5A6B73" opacity="0.8">嘉晃 · James ｜ gahanglee.github.io</text></svg>
