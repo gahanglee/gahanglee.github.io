@@ -154,6 +154,8 @@ button,a{outline-offset:4px;}
 .detail-wrap{position:relative;z-index:1;max-width:760px;margin:0 auto;padding:7rem 2rem 5rem;}
 .back-link{display:inline-flex;align-items:center;gap:6px;color:var(--text-muted);font-size: 0.9rem;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:2.5rem;text-decoration:none;transition:color 0.2s;}
 .back-link:hover{color:var(--teal);}
+.back-bottom{position:relative;z-index:1;max-width:760px;margin:0 auto;padding:0 2rem 4rem;}
+.back-bottom .back-link{margin-bottom:0;}
 .detail-layout{display:grid;grid-template-columns:minmax(180px,300px) 1fr;gap:2.5rem;align-items:start;}
 .detail-figure{position:sticky;top:6rem;}
 .detail-img{width:100%;height:auto;border-radius:8px;box-shadow:0 8px 32px rgba(0,0,0,0.07);object-fit:cover;}
