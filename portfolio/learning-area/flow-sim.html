@@ -67,7 +67,7 @@ canvas{width:100%;max-width:100%;display:block;border-radius:8px;aspect-ratio:10
   <header>
     <p style="margin:0 0 8px"><a href="/portfolio/learning-area/" style="color:var(--accent);font-size:14px">← 回到幼兒學習環境設計實作</a>　<a href="/portfolio/learning-area/classroom-3d.html" style="color:var(--accent);font-size:14px">3D 教室 →</a></p>
     <h1>學習區動線模擬</h1>
-    <p class="lead">20 個圓點代表大中混齡班的幼兒，每次播放都由幼兒自己（隨機）選學習區，額滿的區就選別區。左邊照動線規劃走：前門進、往前到選區板插卡，再沿環狀走道進區，離開走後門；右邊是沒有規劃、各走各的最短路：會穿越別區、從別人的椅子間擠過、走離自己最近的門，但會繞過桌子。</p>
+    <p class="lead">24 個圓點代表大中混齡班的幼兒，每次播放都由幼兒自己（隨機）選學習區，額滿的區就選別區。左邊照動線規劃走：前門進、往前到選區板插卡，再沿環狀走道進區，離開走後門；右邊是沒有規劃、各走各的最短路：會穿越別區、從別人的椅子間擠過、走離自己最近的門，但會繞過桌子。</p>
   </header>
 
   <div class="bar">
@@ -134,7 +134,7 @@ const Z={ // zone rects in meters [x,y,w,h]
   con:{n:'組合建構區',r:[3.9,0.35,2.5,2.45],door:'dCon',shelf:[5.15,0.6],cap:4,tk:'--z-con'},
   lang:{n:'語文區',r:[7.0,0.35,2.7,2.45],door:'dLang',shelf:[9.4,1.6],cap:4,tk:'--z-lang'},
   math:{n:'數學區',r:[0.3,3.6,2.6,2.6],door:'dMath',shelf:[0.6,4.9],cap:6,tk:'--z-math'},
-  blk:{n:'積木區',r:[7.0,3.6,2.7,3.0],door:'dBlk',shelf:[9.4,5.1],cap:6,tk:'--z-blk'}
+  blk:{n:'積木區',r:[7.0,3.6,2.7,3.0],door:'dBlk',shelf:[9.4,5.1],cap:8,tk:'--z-blk'}
 };
 const HUB=[3.6,3.6,2.8,2.3];
 // tables (meters) with their chairs; one kid per chair
@@ -190,7 +190,7 @@ function rng(seed){let s=seed>>>0;return()=>{s=(s*1664525+1013904223)>>>0;return
 function spots(zk,n,r,taken){const [x,y,w,h]=Z[zk].r,out=[];let tries=0;
   while(out.length<n&&tries<4000){tries++;const p=[x+0.45+r()*(w-0.9),y+0.45+r()*(h-0.9)];
     if([...out,...taken].every(q=>d2(p,q)>0.6))out.push(p);}return out;}
-const hubSpots=[...chairsOf('hub')];for(let j=0;j<2;j++)for(let i=0;i<6;i++)hubSpots.push([3.9+i*0.46,5.25+j*0.42]);
+const hubSpots=[...chairsOf('hub')];for(let j=0;j<3;j++)for(let i=0;i<6;i++)hubSpots.push([3.9+i*0.46,5.1+j*0.36]);
 
 // Each run every child chooses an area freely (random). An area that is full is closed on the sign-in board, so the child picks again.
 const R=rng(7);
@@ -201,11 +201,11 @@ const SINKS=[4.15,4.5,4.85,5.2,5.55,5.9].map(x=>[x,7.62]);
 const SEATS=TABLES.flatMap(t=>t.ch.map(p=>({zone:t.zone,p})));
 const pick=a=>a[Math.floor(Math.random()*a.length)];
 let ASSIGN=[],HUBMAP=[],SEATMAP=[],MOVES=[],MOVEDEST=[];
-// meal seats are fixed: each child always eats at the same seat, whichever area they chose (no meals at the listening table)
-const FIXSEAT=(()=>{const m=SEATS.filter(x=>x.zone!=='lang');for(let i=m.length-1;i>0;i--){const j=Math.floor(R()*(i+1));[m[i],m[j]]=[m[j],m[i]];}return m.slice(0,20);})();
+// meal seats are fixed: each child always eats at the same seat, whichever area they chose (24 children need the listening table too)
+const FIXSEAT=(()=>{const m=SEATS.slice();for(let i=m.length-1;i>0;i--){const j=Math.floor(R()*(i+1));[m[i],m[j]]=[m[j],m[i]];}return m.slice(0,24);})();
 function choose(){
   const occ={};for(const z in plan)occ[z]=new Set();ASSIGN=[];
-  for(let i=0;i<20;i++){const z=pick(Object.keys(plan).filter(q=>occ[q].size<CAP[q]));const sp=pick(zoneSpots[z].filter(p=>!occ[z].has(p)));occ[z].add(sp);ASSIGN.push({zone:z,spot:sp});}
+  for(let i=0;i<24;i++){const z=pick(Object.keys(plan).filter(q=>occ[q].size<CAP[q]));const sp=pick(zoneSpots[z].filter(p=>!occ[z].has(p)));occ[z].add(sp);ASSIGN.push({zone:z,spot:sp});}
   const idx=ASSIGN.map((a,i)=>i).sort((p,q)=>Z[ASSIGN[p].zone].shelf[0]-Z[ASSIGN[q].zone].shelf[0]||Z[ASSIGN[p].zone].shelf[1]-Z[ASSIGN[q].zone].shelf[1]);
   const hs=hubSpots.slice().sort((p,q)=>p[0]-q[0]||p[1]-q[1]);HUBMAP=[];idx.forEach((k,j)=>HUBMAP[k]=hs[j]);
   SEATMAP=FIXSEAT;
@@ -221,7 +221,7 @@ const SCEN=[
  {d:'學習區時間中，6 位幼兒要換區：先回選區板換姓名卡，再走到新的學習區。其他幼兒留在原區。'},
  {d:'收拾時間：每位幼兒先把教具放回自己那一區的櫃子，再到中間低區集合。'},
  {d:'集合後放學：幼兒從中間低區依序走後門出去，到門外鞋櫃換鞋；前門只進不出，不會交錯。'},
- {d:'午餐：從學習區走後門出去洗手 → 前門進來到配膳台取餐 → 入座吃飯 → 餐具送回收區 → 再走後門出去漱口刷牙 → 前門進來回座位。每位幼兒有固定的用餐座位，在中間低區與數學、美勞、組合建構區的桌子。'},
+ {d:'午餐：從學習區走後門出去洗手 → 前門進來到配膳台取餐 → 入座吃飯 → 餐具送回收區 → 再走後門出去漱口刷牙 → 前門進來回座位。每位幼兒有固定的用餐座位，在中間低區與數學、美勞、組合建構、語文區的桌子。'},
  {d:'點心：走後門出去洗手 → 前門進來到配膳台拿點心 → 入座 → 吃完送回收區 → 回到原本的學習區。'}
 ];
 
