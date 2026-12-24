@@ -2,6 +2,7 @@
 layout: post
 title: "爬上爬下，孩子在學什麼？"
 date: 2026-12-05
+section: movement
 category: 動作發展
 emoji: 🧗
 emoji_bg: "rgba(107,155,138,0.15)"

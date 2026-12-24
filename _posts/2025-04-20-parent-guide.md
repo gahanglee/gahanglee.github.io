@@ -2,6 +2,7 @@
 layout: post
 title: "家長怎麼在家練習情緒教育？五個簡單好上手的方法"
 date: 2025-04-20
+section: family
 category: 親子教育
 emoji: 🤝
 emoji_bg: "rgba(107,155,138,0.12)"

@@ -2,6 +2,7 @@
 layout: post
 title: "一個角錐，五種玩法"
 date: 2026-12-08
+section: movement
 category: 教具活用
 emoji: 🔶
 emoji_bg: "rgba(217,105,42,0.12)"

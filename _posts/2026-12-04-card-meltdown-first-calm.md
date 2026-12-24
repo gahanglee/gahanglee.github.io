@@ -2,6 +2,7 @@
 layout: post
 title: "孩子正在崩潰，先別急著講道理"
 date: 2026-12-04
+section: emotion
 category: 情緒陪伴
 emoji: 🌧️
 emoji_bg: "rgba(201,99,42,0.12)"

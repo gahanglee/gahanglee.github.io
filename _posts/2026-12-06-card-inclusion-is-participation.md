@@ -2,6 +2,7 @@
 layout: post
 title: "同在一間教室，就是融合嗎？"
 date: 2026-12-06
+section: inclusion
 category: 融合教育
 emoji: 🤝
 emoji_bg: "rgba(120,100,180,0.12)"

@@ -1,20 +1,30 @@
 ---
 layout: default
-title: 部落格
+title: 文章
 permalink: /blog/
+description: "幼兒特教巡迴輔導的實務心得、社會情緒學習（SEL）策略、融合教育與研究文獻筆記。"
 ---
 <div class="wrap">
   <section class="section" style="border-top:none;padding-top:7rem">
     <span class="section-tag">教學日誌與資源分享</span>
-    <h2 class="section-title">部落格文章</h2>
-    <p style="color:var(--text-muted);margin-bottom:2.5rem;font-size:0.95rem;line-height:1.85">分享幼兒特教教學心得、SEL 實踐策略，以及用科技做教育的各種嘗試。</p>
+    <h2 class="section-title">文章</h2>
+    <p style="color:var(--text-muted);margin-bottom:1.5rem;font-size:0.95rem;line-height:1.85">分享幼兒特教教學心得、SEL 實踐策略、研究與文獻筆記，以及用科技做教育的各種嘗試。</p>
 
     {% if site.posts.size == 0 %}
     <p style="color:var(--text-muted);font-style:italic">目前還沒有文章，敬請期待！</p>
     {% else %}
+    <div class="cat-filter" role="group" aria-label="依分類篩選文章">
+      <button type="button" class="cat-chip is-active" data-cat="all" aria-pressed="true">全部 <span class="cat-count">{{ site.posts.size }}</span></button>
+      {% for s in site.data.sections %}
+      {% assign n = site.posts | where: "section", s.key | size %}
+      {% if n > 0 %}
+      <button type="button" class="cat-chip" data-cat="{{ s.key }}" aria-pressed="false">{{ s.name }} <span class="cat-count">{{ n }}</span></button>
+      {% endif %}
+      {% endfor %}
+    </div>
     <div class="blog-stack">
       {% for post in site.posts %}
-      <a href="{{ post.url | relative_url }}" class="b-card">
+      <a href="{{ post.url | relative_url }}" class="b-card" data-section="{{ post.section | default: 'essay' }}">
         <div class="b-icon" style="background:{{ post.emoji_bg | default: 'rgba(107,155,138,0.12)' }}">{{ post.emoji | default: '📝' }}</div>
         <div>
           <h4>{{ post.title }}</h4>
@@ -27,6 +37,50 @@ permalink: /blog/
       </a>
       {% endfor %}
     </div>
+    <p class="cat-empty" hidden style="color:var(--text-muted);font-style:italic">這個分類還沒有文章。</p>
     {% endif %}
   </section>
 </div>
+
+<style>
+  .cat-filter{display:flex;flex-wrap:wrap;gap:0.5rem;margin-bottom:1.75rem;}
+  .cat-chip{font:inherit;font-size:0.88rem;padding:0.4rem 0.9rem;border-radius:999px;border:1px solid var(--teal-dim);background:transparent;color:var(--teal);cursor:pointer;transition:background 0.2s,color 0.2s;}
+  .cat-chip:hover{background:var(--teal-soft);}
+  .cat-chip.is-active{background:var(--teal);color:#fff;border-color:var(--teal);}
+  .cat-chip:focus-visible{outline:3px solid var(--orange);outline-offset:2px;}
+  .cat-count{opacity:0.75;font-size:0.8em;margin-left:0.15rem;}
+</style>
+<script>
+  (function () {
+    var chips = document.querySelectorAll('.cat-chip');
+    var cards = document.querySelectorAll('.blog-stack .b-card');
+    var empty = document.querySelector('.cat-empty');
+    if (!chips.length) return;
+    function apply(cat) {
+      var shown = 0;
+      chips.forEach(function (c) {
+        var on = c.getAttribute('data-cat') === cat;
+        c.classList.toggle('is-active', on);
+        c.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+      cards.forEach(function (card) {
+        var ok = cat === 'all' || card.getAttribute('data-section') === cat;
+        card.style.display = ok ? '' : 'none';
+        if (ok) shown++;
+      });
+      if (empty) empty.hidden = shown > 0;
+    }
+    chips.forEach(function (c) {
+      c.addEventListener('click', function () {
+        var cat = c.getAttribute('data-cat');
+        apply(cat);
+        var url = new URL(window.location.href);
+        if (cat === 'all') url.searchParams.delete('cat'); else url.searchParams.set('cat', cat);
+        history.replaceState(null, '', url);
+      });
+    });
+    var initial = new URLSearchParams(window.location.search).get('cat');
+    var valid = Array.prototype.some.call(chips, function (c) { return c.getAttribute('data-cat') === initial; });
+    apply(valid ? initial : 'all');
+  })();
+</script>

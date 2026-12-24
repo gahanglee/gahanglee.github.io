@@ -2,6 +2,7 @@
 layout: post
 title: "探索，是自由還是引導？"
 date: 2026-12-13
+section: inclusion
 category: 教學策略
 emoji: 🧩
 emoji_bg: "rgba(122,91,181,0.12)"

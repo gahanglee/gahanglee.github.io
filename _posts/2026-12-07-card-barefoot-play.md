@@ -2,6 +2,7 @@
 layout: post
 title: "脫掉鞋子，腳也在上課"
 date: 2026-12-07
+section: movement
 category: 動作發展
 emoji: 🦶
 emoji_bg: "rgba(184,121,26,0.12)"

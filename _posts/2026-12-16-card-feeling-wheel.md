@@ -2,6 +2,7 @@
 layout: post
 title: "情緒輪怎麼用：從「開心、難過、生氣、害怕」走到更貼近的詞"
 date: 2026-12-16
+section: emotion
 category: 情緒陪伴
 emoji: 🎡
 emoji_bg: "rgba(107,91,181,0.12)"
