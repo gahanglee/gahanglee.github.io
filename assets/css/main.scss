@@ -179,6 +179,11 @@ button,a{outline-offset:4px;}
 .post-content ul,.post-content ol{padding-left:1.5em;margin-bottom:1.25rem;}
 .post-content li{margin-bottom:5px;line-height:1.8;color:var(--text-muted);}
 .post-content blockquote{border-left:3px solid var(--teal);padding:0.85rem 1.5rem;margin:1.75rem 0;background:var(--teal-soft);border-radius:0 var(--radius-sm) var(--radius-sm) 0;font-style:italic;color:var(--text-muted);}
+.post-content table{display:block;width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;border-collapse:collapse;margin:1.5rem 0;font-size:0.92rem;}
+.post-content th,.post-content td{padding:0.6rem 0.8rem;border-bottom:1px solid var(--border);text-align:left;vertical-align:top;line-height:1.7;min-width:7em;}
+.post-content th{color:var(--text);font-weight:700;background:var(--teal-soft);}
+.post-content td{color:var(--text-muted);}
+.post-content th:first-child,.post-content td:first-child{white-space:nowrap;min-width:0;}
 
 /* ── STATS BAR ── */
 .stats-bar{background:var(--bg-soft);border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:1.5rem 2rem;display:flex;justify-content:center;flex-wrap:wrap;}
