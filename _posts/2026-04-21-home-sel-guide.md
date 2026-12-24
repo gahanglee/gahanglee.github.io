@@ -2,6 +2,7 @@
 layout: post
 title: "居家情緒教育指南：三個日常情境對話範例"
 date: 2026-04-21
+section: family
 category: 家長資源
 emoji: 🏠
 emoji_bg: "rgba(107,155,138,0.12)"

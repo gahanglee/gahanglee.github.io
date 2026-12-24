@@ -2,6 +2,7 @@
 layout: post
 title: "平衡木，不只是走過去"
 date: 2026-12-10
+section: movement
 category: 教具活用
 emoji: 🪵
 emoji_bg: "rgba(44,127,168,0.12)"

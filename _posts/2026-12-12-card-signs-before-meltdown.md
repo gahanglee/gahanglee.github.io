@@ -2,6 +2,7 @@
 layout: post
 title: "爆發之前，孩子常先「舉手」"
 date: 2026-12-12
+section: emotion
 category: 情緒陪伴
 emoji: 🚦
 emoji_bg: "rgba(184,134,26,0.12)"

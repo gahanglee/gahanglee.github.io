@@ -1,0 +1,13 @@
+# 文章分類：key 對應文章 front matter 的 section
+- key: emotion
+  name: 情緒教育與 SEL
+- key: inclusion
+  name: 融合教育與特教實務
+- key: movement
+  name: 動作發展與教具
+- key: family
+  name: 家長與照顧者
+- key: research
+  name: 研究與文獻筆記
+- key: essay
+  name: 隨筆

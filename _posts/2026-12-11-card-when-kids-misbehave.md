@@ -2,6 +2,7 @@
 layout: post
 title: "孩子做錯事，三步驟帶著走"
 date: 2026-12-11
+section: inclusion
 category: 行為引導
 emoji: 🧭
 emoji_bg: "rgba(76,138,58,0.12)"

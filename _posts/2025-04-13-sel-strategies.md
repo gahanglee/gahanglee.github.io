@@ -2,6 +2,7 @@
 layout: post
 title: "如何在幼兒園融入 SEL 教學？三個實用策略"
 date: 2025-04-13
+section: emotion
 category: 教學策略
 emoji: 🎯
 emoji_bg: "rgba(217,115,66,0.10)"

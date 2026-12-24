@@ -2,6 +2,7 @@
 layout: post
 title: "正向行為支持（PBS）：特教現場的溫柔革命"
 date: 2026-04-23
+section: inclusion
 category: 特教理念
 emoji: 🌿
 emoji_bg: "rgba(107,155,138,0.15)"
